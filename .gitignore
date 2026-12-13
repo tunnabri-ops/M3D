@@ -1,0 +1,6 @@
+node_modules/
+*.stl
+*.obj
+*.ply
+*.gltf
+.DS_Store

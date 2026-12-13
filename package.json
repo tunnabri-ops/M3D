@@ -1,0 +1,11 @@
+{
+  "name": "m3d",
+  "version": "1.0.0",
+  "description": "Headless parametric 3D modelling for scripts and AI agents: text-script scenes, watertight shells, STL/OBJ/PLY/glTF/SVG export, CLI, web studio and MCP server. Zero dependencies.",
+  "main": "src/m3d.js",
+  "bin": { "m3d": "src/cli.js" },
+  "scripts": { "start": "node src/cli.js serve", "test": "node --test" },
+  "keywords": ["3d", "cad", "parametric", "stl", "gltf", "mesh", "mcp", "ai-agents", "zero-dependencies"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
