@@ -1,0 +1,8 @@
+# Toy rocket: body, nose cone, fins, window
+cylinder body   radius=14 height=70 at=0,0,45  color=white
+cone     nose   radius=14 height=30 at=0,0,95  color=red
+sphere   window radius=6 at=0,-12.5,62 color=cyan
+box      fin-a  size=3,20,26 at=0,20,16  color=red
+box      fin-b  size=20,3,26 at=20,0,16  color=red
+box      fin-c  size=20,3,26 at=-20,0,16 color=red
+cylinder nozzle radius=8 height=12 at=0,0,6 color=grey

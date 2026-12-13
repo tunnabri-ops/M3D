@@ -1,0 +1,5 @@
+# L-bracket with a boss and a rib (units: mm)
+box      base  size=60,40,6   at=0,0,3    color=grey
+box      wall  size=60,6,44   at=0,17,25   color=grey
+cylinder boss  radius=9 height=14 at=0,-6,13 color=teal
+wedge    rib   size=6,30,34   at=0,2,23    color=orange
